@@ -1,1 +1,1 @@
-![download](https://github.com/Jhonier3/Media-tecnica/assets/160777100/39f8d48f-7bc0-4cdc-92eb-66a367930d75)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.epitech-it.es%2Falgoritmo-diferentes-tipos%2F&psig=AOvVaw1X-Vxhnd3osmo2tWuMSwOP&ust=1712411977867000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCNDrn7eeq4UDFQAAAAAdAAAAABAL)
