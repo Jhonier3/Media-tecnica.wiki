@@ -4,5 +4,4 @@
 
 ## Ejercicio suma de dos numero
 
-![image](https://github.com/Jhonier3/Media-tecnica/assets/160777100/5a1ffe43-036b-4285-a191-2a833e0d4044)
-
+![image](https://github.com/Jhonier3/Media-tecnica/assets/160777100/a6abb7e5-98ff-4459-889b-7125379822af)
