@@ -1,1 +1,1 @@
-El Lenguaje Unificado de Modelado (UML) desempeña un rol importante no solo en el desarrollo de software, sino también en los sistemas que no tienen software en muchas industrias, ya que es una forma de mostrar visualmente el comportamiento y la estructura de un sistema o proceso.
+![Captura de pantalla (22)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/a7ba9cc2-602b-4470-8a6a-b37c038c151f)
