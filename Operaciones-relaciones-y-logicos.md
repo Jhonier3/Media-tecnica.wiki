@@ -3,3 +3,7 @@
 ![Imagen de WhatsApp 2024-04-19 a las 10 39 10_547ce5fa](https://github.com/Jhonier3/Media-tecnica/assets/160777100/c869df3d-1f16-425f-b15f-3c16e881a38d)
 ![Captura de pantalla (26)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/b455bd7b-8157-4d16-801f-52fd84c3b554)
 ![Captura de pantalla (24)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/acd04e63-f788-437c-b2ec-8d6427c69c88)
+![Captura de pantalla (26)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/f5a10f94-144e-4f04-8257-618447480806)
+![Captura de pantalla (30)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/67b11d70-e7cb-4a0d-ab15-6333c4f9b04e)
+![Captura de pantalla (31)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/88c7740e-4518-42fa-beb0-0a88a4e7cad4)
+![Captura de pantalla (32)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/661face1-d3c1-4e33-9733-1f57e06da096)
