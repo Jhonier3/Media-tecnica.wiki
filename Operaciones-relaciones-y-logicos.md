@@ -7,3 +7,7 @@
 ![Captura de pantalla (30)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/67b11d70-e7cb-4a0d-ab15-6333c4f9b04e)
 ![Captura de pantalla (31)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/88c7740e-4518-42fa-beb0-0a88a4e7cad4)
 ![Captura de pantalla (32)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/661face1-d3c1-4e33-9733-1f57e06da096)
+
+![Captura de pantalla (1)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/792f9e1d-ae0e-4bba-9255-005e5e86f2ce)
+![Captura de pantalla (2)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/525673d1-1539-46f3-93ea-78e2152e8e75)
+![Captura de pantalla (3)](https://github.com/Jhonier3/Media-tecnica/assets/160777100/bd2f4704-8877-48fd-96d9-f3c2d9379ea8)
